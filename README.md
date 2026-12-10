@@ -39,7 +39,7 @@ The dataset did not contain cost or profit information, so higher revenue could 
 
 ![Superstore Sales Dashboard](Superstore%20Sales%20Dashboard.png)
 
-[View my interactive Tableau Public dashboard]((https://public.tableau.com/views/Superstore_Tableau_Dashboard_17947764398080/SuperstoreSalesDashboard?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
+[View my interactive Tableau Public dashboard](https://public.tableau.com/views/Superstore_Tableau_Dashboard_17947764398080/SuperstoreSalesDashboard?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Project Files
 
