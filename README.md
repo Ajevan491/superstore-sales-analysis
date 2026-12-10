@@ -43,9 +43,11 @@ The dataset did not contain cost or profit information, so higher revenue could 
 
 ## Project Files
 
-- [Excel Data Cleaning](Superstore_Data_Cleaning.xlsx)
+- [Excel Data Cleaning Workbook](Superstore_Data_Cleaning.xlsx)
 - [SQL Queries](Superstore_SQL_Queries.sql)
 - [Full Analysis Report](Superstore_Report.pdf)
+
+The Excel workbook can be downloaded and opened in Microsoft Excel to explore the data cleaning process, formulas, PivotTables and analysis.
 
 ## What I Learned
 
